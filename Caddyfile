@@ -1,0 +1,14 @@
+{
+  # admin off for local
+  admin off
+  auto_https off
+  http_port 80
+}
+
+api.localhost {
+  reverse_proxy backend:8080
+}
+
+app.localhost {
+  reverse_proxy frontend:3000
+}

@@ -1,0 +1,39 @@
+# Common
+.env
+.env.local
+.env.*.local
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Kilo plans / kiro specs (local only)
+.kiro/
+.kilo/
+
+# Backend (Go)
+backend/bin/
+backend/server
+backend/server.exe
+backend/coverage.out
+
+# Frontend (Next.js)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+frontend/coverage/
+frontend/next-env.d.ts
+frontend/tsconfig.tsbuildinfo
+
+# Docker volumes
+postgres-data/
+redis-data/
+caddy-data/
+caddy-config/
